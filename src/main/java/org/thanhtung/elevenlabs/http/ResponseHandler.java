@@ -69,7 +69,6 @@ public class ResponseHandler {
         }else {
             System.out.println("Sever error");
         }
-
     }
     public static void closeQuietly(CloseableHttpResponse response){
         try{

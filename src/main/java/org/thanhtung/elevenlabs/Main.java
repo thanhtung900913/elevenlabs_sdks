@@ -1,11 +1,16 @@
 package org.thanhtung.elevenlabs;
 
 public class Main {
+    static class number{
+        public static int a = 20;
+
+    }
     public static void main(String[] args) {
-        String[] arr = new String[]{"faf", "fafa", "popore"};
-        for (String s : arr) {
-            
-        }
-        System.out.println("Hello world!");
+        number n = new number();
+        add(n);
+        System.out.println(n.a);
+    }
+    public static void add(number n){
+        number.a += 10;
     }
 }
